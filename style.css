@@ -1,0 +1,627 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-black:#202020;
+    --primary-blue:#0578ff;
+    --white:#fff;
+    --primary-gray:#90a3bf;
+    --good-yellow:#ffc501;
+    --bg-gray:#f5f5f5;
+    --font-family:"Poppins", sans-serif;
+}
+
+body{
+    font-family: var(--font-family);
+    background:linear-gradient(
+    to top,
+    #f5f5f5 0%,
+    #DDECFF 50%,
+    #F5F5F5 100%
+    );
+}
+
+h1{
+    font-size: 64px;
+    font-weight: 700;
+}
+
+
+h2{
+    color: var(--primary-black);
+    font-weight: 700;
+    font-size: 64px;
+}
+
+.wrapper {
+    width: 1312px;
+    margin: 0 auto;
+}
+
+/*TICKETS*/
+#tickets{
+    padding-top: 64px;
+    padding-bottom: 128px;
+}
+#tickets>div{
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+
+}
+#tickets>div>div{
+    width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+
+/* Контейнер для минуса, единицы и плюса */
+#tickets form .counter_block > div {
+    display: flex;
+    align-items: center;  /* Это выравнивает все три элемента по центру по вертикали */
+    gap: 8px;
+}
+
+/* Общие стили для всех трёх элементов */
+#tickets form .counter_block span {
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;  /* Запрещает сжатие элементов */
+}
+
+
+#tickets form>div:first-child{
+    background-color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 24px;
+    border-radius: 16px;
+}
+
+#tickets form{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#tickets form .counter_block{
+    display: flex;
+    gap: 6px;
+}
+#tickets form .counter_block span:first-child {
+    margin-left: -0.5px;
+}
+
+#tickets form>div:nth-child(2) input,
+#tickets form>div:nth-child(3) input{
+    padding: 16px 24px;
+    border-radius: 16px;
+    border: none;
+    width: 304px;
+    flex-direction: column;
+    display: flex;
+    gap: 16px;
+    
+}
+
+#tickets form>div:nth-child(2){
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    
+}
+#tickets form>div:nth-child(2) label {
+    display: flex;
+     flex-direction: column;
+     gap: 16px;
+}
+#tickets  form>div:nth-child(3){
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+#tickets  form>div>:nth-child(3)>div{
+    display: flex;
+    gap: 32px;
+}
+#tickets form>div:nth-child(4) input{
+    padding: 16px 24px;
+    border-radius: 16px;
+    border: none;
+    width: 304px;
+    
+}
+#tickets form>button{
+    background-color: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    padding: 16px 0;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 20px;
+    cursor: pointer;
+}
+#tickets>div>img{
+    width: 640px;
+   /* height: 704px;*/
+   object-fit: contain;
+}
+
+
+/* MENU */
+.header{
+    padding: 32.5px;
+}
+.header>div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header>div>img:nth-child(2){
+    display: none;
+}
+.header>div>img:last-child{
+    display: none;
+    cursor: pointer;
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 96px;
+    font-size: 20px;
+}
+.header ul>li:last-child{
+    font-weight: 500;
+    cursor: pointer;
+}
+.header a{
+    text-decoration: none;
+    color: black;
+}
+
+/* ACHIEVEMENTS */
+#achievements{
+    color: var(--white);
+    background-color: var(--primary-blue);
+    padding: 59.5px 0;
+    
+}
+
+#achievements>div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#achievements>div>div>p{
+    text-align: center;
+}
+
+#achievements >div>div>p:first-child{
+    font-size: 50px;
+    font-weight: 700;
+    
+}
+
+#achievements >div>div>p:last-child{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/*Gallery*/
+#gallery>div>div{
+     display: grid;
+    grid-template-columns: 528px 305px 416px;
+    grid-template-rows: 376px 88px 264px;
+    gap: 24px;
+    
+}
+#gallery>div>div>img:last-child{
+    grid-row:3;
+    grid-column:2;
+    width: 753 px;
+    height: 264px;
+    object-fit: cover;
+}
+
+
+
+#gallery{
+    padding:130px 0;
+}
+
+#gallery>div{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#apps{
+    background-color: var(--good-yellow);
+    display: flex;
+    text-align: center;
+    height: 462px;
+}
+#apps>div>h2{
+    padding: 40px 0;
+    margin-top: 100px;
+}
+#apps .wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.iconka_2 {
+    display: flex;
+    justify-content: center;  /* Центрируем картинки */
+    gap: 100px;  /* Расстояние МЕЖДУ картинками */
+    flex-wrap: wrap;  /* Чтобы на мобилках переносились */
+}
+
+
+.iconka_2 img {
+    height: 60px;  /* Фиксируем высоту */
+    width: auto;   /* Ширина автоматически */
+    object-fit: contain;
+}
+
+
+#faqs{
+    position: relative;
+    z-index: 2;
+    background:transparent;
+}
+.faq {
+  padding: 124px  259px;
+  width: 1440px;
+  height: 826px;
+}
+.faq__title {
+  font-size: 64px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.faq__item:not(:last-of-type) {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.503);
+}
+.faq__question-box {
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+.faq__answer {
+  height: 0;
+  overflow: hidden;
+}
+.faq__answer--visible {
+  padding: 16px 0;
+  height: max-content;
+}
+.faq__image {
+  transition: transform 0.3s ease-in;
+}
+.faq__image--clicked {
+  transform: rotate(45deg);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer  {
+  background-color: #0578FF;
+  color: white;
+}
+.footer__top-box {
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+.footer__bottom-box {
+  padding: 64px 64px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer__links {
+  display: flex;
+}
+.footer__logo {
+  height: 51px;
+}
+.footer__list {
+  width: 192px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.footer__list-item {
+  cursor: pointer;
+}
+.footer__list-item:hover {
+  font-weight: bold;
+}
+.footer__list-item:first-of-type {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.footer__date {
+  padding: 40px 64px 76px;
+}
+
+
+
+
+.contacts {
+  padding: 60px 0;
+  text-align: center;
+  background-color: white;
+  color: black;
+  width: 50%;
+  border-radius: 16px;
+  margin-top: -60px;  /* Было -120px, теперь -60px */
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+}
+.contacts__title {
+  font-size: 64px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  padding: 10px 0;
+}
+.contacts__text {
+  font-size: 28px;
+}
+.contacts__text--extra-margin {
+  margin-bottom: 8px;
+}
+.contacts__adress {
+  margin-top: 30px;
+  font-size: 18px;
+  width: 40%;
+}
+
+
+
+
+
+
+
+
+@media(max-width:1312px){
+    .wrapper{
+        width: 704px;
+    }
+    .header>div>img:last-child{
+        display: inline;
+    }
+
+    .header nav{
+        display: none;
+        background-color: var(--primary-blue);
+        color: white;
+        padding: 64px 20px;
+       
+        
+
+        position: absolute;
+        top: 116px;
+        left: 0;
+        width: 100%;
+       
+
+    }
+
+    .header ul{
+        flex-direction:column;
+        font-size: 48px;
+    }
+
+    .header a{
+        color: var(--white);
+    }
+
+    #tickets>div{
+        justify-content: center;
+    }
+    
+    #tickets>div>img{
+        display: none;
+
+    }
+
+    #achievements>div{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,105px);
+    row-gap: 40px;
+    }
+    #gallery>div>div{
+    display: grid;
+    grid-template-columns: repeat(2,340px);
+    grid-template-rows: 380px 362px 425px 225px;
+}
+#gallery>div>div>img:first-child{
+    width: 704px;
+    height: 380px;
+}
+#gallery>div>div>img:nth-child(4){
+    width: 704px;
+    height: 362px;
+    grid-row: 2;
+    grid-column: 1/span 2;
+}
+#gallery>div>div>img:nth-child(2){
+    width: 340px;
+    height: 425px;
+    grid-row: 3;
+    grid-column: 1;
+}
+#gallery>div>div>img:nth-child(3){
+    grid-row: 3;
+    grid-column: 2;
+    width: 340px;
+    height: 425px;
+}
+#gallery>div>div>img:last-child{
+    width: 704px;
+    height: 225px;
+    grid-row: 4;
+    grid-column: 1/span 2;
+    border-radius: 10px;
+}
+    
+.iconka_2{
+    width: 863px;
+    height: 65px;
+    justify-content: space-between;
+}
+
+.footer__bottom-box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 64px 32px 0px;
+  }
+  .footer__date {
+    padding: 40px 32px 60px;
+  }
+  .contacts {
+    width: 65%;
+  }
+  .contacts__adress {
+    width: 60%;
+  }
+}
+
+
+
+
+
+@media(max-width:704px){
+    .wrapper{
+        width: 320px;
+    }
+
+    .header nav{
+        top: 99px;
+    }
+
+    .header ul{
+        font-size: 32px;
+        gap: 64px;
+    }
+
+    .header>div>img:first-child{
+        display: none;
+    }
+    .header>div>img:nth-child(2){
+        display: inline;
+    }
+    .wrapper h1{
+        font-size: 32px;
+    }
+    .wrapper p{
+        font-size: 11px;
+    }
+     #tickets form>div:nth-child(2){
+        flex-direction: column;
+        gap: 24px;
+    }
+    
+     #tickets form>div:first-child {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+       
+    }
+    
+    
+    #tickets form>div:first-child label {
+        font-size: 13px;
+    }
+    
+    
+    #tickets form .counter_block {
+        margin-left: auto;
+    }
+
+   
+    #tickets>div>div>p{
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    
+    #achievements>div{
+        row-gap: 30px;
+        column-gap: 40px;
+    }
+    #tickets form>div:nth-child(2){
+        flex-direction: column;
+    }
+    #achievements>div{
+    row-gap: 30px;
+    column-gap: 40px;
+    }
+    #achievements>div>div>p:first-child{
+    font-size: 50px;
+    }
+    #achievements>div>div>p:last-child{
+    font-size: 16px;
+    }
+     .footer__links {
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+    width: 100%;
+  }
+  .footer__bottom-box {
+    padding: 40px 20px 0px;
+  }
+  .footer__list {
+    width: calc(50% - 12px);
+  }
+  .footer__date {
+    padding: 40px 20px 64px;
+  }
+  .contacts {
+    width: 90%;
+  }
+}
+
